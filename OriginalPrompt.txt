@@ -1,0 +1,11 @@
+Please critically review the methodology in this repository and improve it.
+
+Create three outputs:
+
+1. A concise bullet-point critique with the main ideas and serious improvements.
+2. A detailed Markdown instruction document for ordinary LLM assistants.
+3. A detailed Markdown instruction document for locally run models and reproducible semantic-analysis workflows.
+
+Improve the methodology, scoring system, discovery loop, number of concepts to consider, weak-verification checks, and candidate-ranking process. Add relevant literature sources.
+
+Then apply the improved process conceptually to theory-only research ideas about the Casimir effect and quantum vacuum fluctuations. Do not propose practical testing plans or apparatus designs. Produce a report on the best theoretical ideas and rate them by interest, feasibility, novelty, plausibility risk, and overall grade.
